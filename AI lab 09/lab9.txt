@@ -1,0 +1,46 @@
+Lab Task 09 - Dataset Selection & Inspection
+Course: AI Lab (AI_LAB_TASKS)
+
+Dataset Source: Kaggle Titanic Dataset (yasserh/titanic-dataset)
+File Used: Titanic-Dataset.csv (House Data demo dataset se alag)
+Permitted Use / Citation: Public Kaggle dataset; koi private ya restricted data shamil nahi.
+
+Dataset Shape: (891, 12)
+Columns: PassengerId, Survived, Pclass, Name, Sex, Age, SibSp, Parch, Ticket, Fare, Cabin, Embarked
+
+Prediction Target: Survived
+Candidate Features: Pclass, Sex, Age, SibSp, Parch, Fare, Embarked
+Raw / Identifier Columns: PassengerId, Name, Ticket, Cabin (model training ke waqt drop ya handle kiye ja sakte hain)
+
+Files Included:
+- Code / Notebook: lab9_titanic.ipynb
+- Output Screenshot: Screenshot 
+- Dataset: Titanic-Dataset.csv
+
+DATASET: Titanic Dataset (Titanic-Dataset.csv)
+SOURCE: Kaggle (yasserh/titanic-dataset)
+SHAPE: (891, 12)
+COLUMNS: PassengerId, Survived, Pclass, Name, Sex, Age, SibSp, Parch, Ticket, Fare, Cabin, Embarked
+
+PREDICTION TARGET: Survived
+CANDIDATE FEATURES: Pclass, Sex, Age, SibSp, Parch, Fare, Embarked
+IDENTIFIER / RAW COLUMNS: PassengerId, Name, Ticket, Cabin
+
+HEAD (FIRST 5 ROWS):
+PassengerId  Survived  Pclass  Name                                                 Sex     Age  SibSp  Parch  Ticket            Fare     Cabin  Embarked
+1            0         3       Braund, Mr. Owen Harris                              male    22.0 1      0      A/5 21171         7.2500   NaN    S
+2            1         1       Cumings, Mrs. John Bradley (Florence Briggs Thayer)  female  38.0 1      0      PC 17599          71.2833  C85    C
+3            1         3       Heikkinen, Miss. Laina                               female  26.0 0      0      STON/O2. 3101282  7.9250   NaN    S
+4            1         1       Futrelle, Mrs. Jacques Heath (Lily May Peel)         female  35.0 1      0      113803            53.1000  C123   S
+5            0         3       Allen, Mr. William Henry                             male    35.0 0      0      373450            8.0500   NaN    S
+
+TAIL (LAST 5 ROWS):
+PassengerId  Survived  Pclass  Name                      Sex     Age   SibSp  Parch  Ticket      Fare    Cabin  Embarked
+887          0         2       Montvila, Rev. Juozas     male    27.0  0      0      211536      13.00   NaN    S
+888          1         1       Graham, Miss. Margaret    female  19.0  0      0      112053      30.00   B42    S
+889          0         3       Johnston, Miss. Catherine female  NaN   1      2      W./C. 6607  23.45   NaN    S
+890          1         1       Behr, Mr. Karl Howell     male    26.0  0      0      111369      30.00   C148   C
+891          0         3       Dooley, Mr. Patrick       male    32.0  0      0      370376      7.75    NaN    Q
+
+OBSERVATIONS:
+- Missing values present in Age and Cabin (and minor in Embarked).
