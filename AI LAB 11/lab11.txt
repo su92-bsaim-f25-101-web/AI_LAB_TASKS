@@ -1,0 +1,42 @@
+AI LAB 11 - DATA SPLITTING, MODEL TRAINING AND EVALUATION
+Name: Abdul Moiz
+Roll No: su92-bsaim-f25-101
+Course: AI Lab (CS4944)
+Dataset: data-processed.csv (Titanic Dataset from Lab 10)
+Target Column: Survived (0 = No, 1 = Yes)
+
+Train/Test Split:
+Train shape: (712, 7) Test shape: (179, 7)
+Method: train_test_split(X, y, test_size=0.2, random_state=42, stratify=y)
+Features: ['Pclass', 'Sex', 'Age', 'SibSp', 'Parch', 'Fare', 'Embarked']
+
+Model:
+LogisticRegression(max_iter=1000)
+
+Evaluation Metrics (Test Set):
+Accuracy : 0.8045
+Precision: 0.7931
+Recall   : 0.6667
+F1-score : 0.7244
+
+Confusion Matrix:
+[[98 12]
+ [23 46]]
+
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.81      0.89      0.85       110
+           1       0.79      0.67      0.72        69
+
+    accuracy                           0.80       179
+   macro avg       0.80      0.78      0.79       179
+weighted avg       0.80      0.80      0.80       179
+
+Save & Reload Verification:
+Saved File: titanic_model.joblib
+Output: Saved & reloaded successfully. Sample predictions: [0 0 0 0 1]
+
+Limitation & Improvement:
+- Limitation: Linear decision boundary and simple preprocessing may miss non-linear patterns.
+- Improvement: Test Random Forest / Gradient Boosting and feature engineering.
