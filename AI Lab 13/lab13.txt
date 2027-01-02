@@ -1,0 +1,26 @@
+AI Lab 13 - End-to-End Titanic Pipeline & Flask Execution Log
+=============================================================
+Dataset: Titanic train.csv (target: Survived)
+Selected Features: Pclass, Sex, Age, SibSp, Parch, Fare, Embarked
+Split: train_test_split(test_size=0.2, random_state=42, stratify=y)
+Pipeline: ColumnTransformer (median + StandardScaler for numeric; most_frequent + OneHotEncoder for categorical)
+Serialization: best_titanic_pipeline.joblib (scikit-learn 1.6.1 in Colab; matched locally)
+
+Environment & Debugging Notes:
+- Colab initially had train.csv.csv; renamed to train.csv.
+- Local Flask initially failed with _RemainderColsList unpickling error due to scikit-learn mismatch; resolved by installing scikit-learn==1.6.1 in Python 3.13.
+
+Model Comparison (Paste actual Colab outputs):
+- Logistic Regression: <PASTE_ACCURACY>
+- Decision Tree: <PASTE_ACCURACY>
+- Random Forest: <PASTE_ACCURACY>
+- SVM: <PASTE_ACCURACY>
+- Selected Best Pipeline: <PASTE_BEST_MODEL>
+
+Flask Verification Tests (http://127.0.0.1:5000):
+1. Valid Test 1 (Pclass=1, Sex=female, Age=28, SibSp=0, Parch=0, Fare=80.0, Embarked=C)
+   -> Model Estimate: Survived (1)
+2. Valid Test 2 (Second passenger test capture)
+   -> Model Estimate: Did Not Survive (0)
+3. Invalid Input Test (Out-of-range Age)
+   -> Invalid input: Age must be between 0 and 120.
