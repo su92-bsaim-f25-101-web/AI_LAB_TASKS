@@ -1,0 +1,3 @@
+Create a single-page Python Flask web application for the Titanic dataset (data-processed.csv), target column Survived (0/1), using the saved model titanic_model.joblib loaded with joblib.
+Features in exact order: Pclass, Sex, Age, SibSp, Parch, Fare, Embarked.
+Include a form with inputs for all features, a Predict button, server-side input validation with clear error messages for invalid inputs, and display the result clearly as a model estimate rather than a guaranteed outcome.

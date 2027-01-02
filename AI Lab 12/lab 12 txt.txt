@@ -1,0 +1,28 @@
+AI LAB 12 - FLASK WEB APP INTEGRATION
+Name: Abdul Moiz
+Roll No: su92-bsaim-f25-101
+Course: AI Lab (CS4944)
+Dataset: data-processed.csv (Titanic Dataset from Lab 10)
+Target Column: Survived (0 = No, 1 = Yes)
+Model File: titanic_model.joblib (loaded via joblib.load)
+App URL: http://127.0.0.1:5000
+
+Features Order:
+Pclass, Sex, Age, SibSp, Parch, Fare, Embarked
+
+Environment & Run Command:
+- Python 3.13 executable used in VS Code terminal
+- Install: pip install -r requirements.txt
+- Run: python app.py
+- Note: scikit-learn version mismatch warning appeared during unpickling (1.6.1 vs 1.10.0), app still started and served requests.
+
+Test Cases:
+1. Valid Input #1: Pclass=1, Sex=0, Age=28, SibSp=0, Parch=0, Fare=80, Embarked=0
+   Result: Model estimate survived 
+2. Valid Input #2: Pclass=3, Sex=1, Age=30, SibSp=0, Parch=0, Fare=7.25, Embarked=2
+   Result: Model estimate didnot survive 
+3. Invalid Input #1: Age=-5 (or Pclass=9)
+   Result: invalid input :pclass must be 1 2 3 
+
+Disclaimer:
+Predictions are displayed as model estimates, not guaranteed outcomes.
