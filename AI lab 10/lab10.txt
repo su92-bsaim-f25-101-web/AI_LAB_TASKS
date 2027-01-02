@@ -1,0 +1,18 @@
+AI LAB 10 - EDA & PRE-PROCESSING LOG
+Dataset: Titanic-Dataset.csv (Kaggle)
+Target: Survived
+
+Before Cleaning Shape: (891, 12)
+After Cleaning Shape: (891, 11)
+Duplicate Rows: 0
+
+Changes Made:
+1. Kept raw file (Titanic-Dataset.csv) unchanged.
+2. Dropped 'Cabin' column due to excessive missing values.
+3. Filled missing numerical values ('Age', 'Fare') with mean.
+4. Filled missing categorical values ('Embarked') with mode.
+5. Encoded 'Sex' and 'Embarked' using LabelEncoder.
+6. Exported cleaned dataset to 'data-processed.csv'.
+
+Remaining Missing Values: 0 in all columns
+Plot Saved: survived_count.png
