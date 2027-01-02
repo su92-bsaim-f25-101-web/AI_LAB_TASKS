@@ -1,0 +1,27 @@
+﻿Query: I need help with the library
+Tokens: ['i', 'need', 'help', 'with', 'the', 'library']
+Service: library (library)
+Visited (BFS): helpdesk -> library
+Route: helpdesk -> library
+Reply: Library desk handles borrowing, returns, and study seating.
+--------------------------------------------------
+Query: Where is the registration office?
+Tokens: ['where', 'is', 'the', 'registration', 'office']
+Service: registration (registration)
+Visited (BFS): helpdesk -> registration
+Route: helpdesk -> registration
+Reply: Registration Office handles enrollment, transcripts, and timetable requests.
+--------------------------------------------------
+Query: Need to pay my fee challan and check scholarship
+Tokens: ['need', 'to', 'pay', 'my', 'fee', 'challan', 'and', 'check', 'scholarship']
+Service: finance (finance)
+Visited (BFS): helpdesk -> finance
+Route: helpdesk -> finance
+Reply: Finance Desk assists with fee challans, dues, and scholarship checks.
+--------------------------------------------------
+Query: How do I launch a rocket to Mars?
+Tokens: ['how', 'do', 'i', 'launch', 'a', 'rocket', 'to', 'mars']
+Service: unknown
+Route: N/A
+Reply: Query not recognized. Ask about library, registration, finance, or IT desk.
+--------------------------------------------------
